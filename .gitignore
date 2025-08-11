@@ -1,0 +1,7 @@
+bin/
+obj/
+store.db
+*.sqlite
+*.db
+*.db-shm
+*.db-wal
