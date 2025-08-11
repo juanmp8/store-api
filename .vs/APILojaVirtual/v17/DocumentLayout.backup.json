@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos\\DotNet\\APILojaVirtual\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|c:\\projetos\\dotnet\\apilojavirtual\\apilojavirtual\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|solutionrelative:apilojavirtual\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|c:\\projetos\\dotnet\\apilojavirtual\\apilojavirtual\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|solutionrelative:apilojavirtual\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|c:\\projetos\\dotnet\\apilojavirtual\\apilojavirtual\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|solutionrelative:apilojavirtual\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|c:\\projetos\\dotnet\\apilojavirtual\\apilojavirtual\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|solutionrelative:apilojavirtual\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|c:\\projetos\\dotnet\\apilojavirtual\\apilojavirtual\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|solutionrelative:apilojavirtual\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|c:\\projetos\\dotnet\\apilojavirtual\\apilojavirtual\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|solutionrelative:apilojavirtual\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|c:\\projetos\\dotnet\\apilojavirtual\\apilojavirtual\\apilojavirtual.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7E981478-A4FC-42E7-829E-5A4B38EF1A5E}|APILojaVirtual\\APILojaVirtual.csproj|solutionrelative:apilojavirtual\\apilojavirtual.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Program.cs",
+              "RelativeDocumentMoniker": "APILojaVirtual\\Program.cs",
+              "ToolTip": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Program.cs",
+              "RelativeToolTip": "APILojaVirtual\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T21:51:02.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "APILojaVirtual\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "APILojaVirtual\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T21:14:21.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\appsettings.json",
+              "RelativeDocumentMoniker": "APILojaVirtual\\appsettings.json",
+              "ToolTip": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\appsettings.json",
+              "RelativeToolTip": "APILojaVirtual\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-09T21:12:45.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "APILojaVirtual\\Entities\\Order.cs",
+              "ToolTip": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Entities\\Order.cs",
+              "RelativeToolTip": "APILojaVirtual\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T20:30:15.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "APILojaVirtual\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "APILojaVirtual\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T20:28:11.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "APILojaVirtual\\Entities\\Product.cs",
+              "ToolTip": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\Entities\\Product.cs",
+              "RelativeToolTip": "APILojaVirtual\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T20:20:27.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "APILojaVirtual",
+              "DocumentMoniker": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\APILojaVirtual.csproj",
+              "RelativeDocumentMoniker": "APILojaVirtual\\APILojaVirtual.csproj",
+              "ToolTip": "C:\\Projetos\\DotNet\\APILojaVirtual\\APILojaVirtual\\APILojaVirtual.csproj*",
+              "RelativeToolTip": "APILojaVirtual\\APILojaVirtual.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T20:09:17.091Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
